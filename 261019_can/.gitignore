@@ -1,0 +1,4 @@
+build/
+.fsm.sch.verilog.xml
+*.swp
+__pycache__/

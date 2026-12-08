@@ -13,4 +13,5 @@ package can_pkg;
     `include "can_coverage.sv"
     `include "can_env.sv"
     `include "can_test.sv"
+    `include "can_fault_test.sv"
 endpackage

@@ -342,7 +342,9 @@ module can_tx (
             end
             TX_IDLE: begin
                 tx_error_state_flag_next = 0;
-                tx_ready_next            = 1;
+                // A buffered request is already owned by TX, even before SOF.
+                // Keep ready low until this frame completes.
+                tx_ready_next            = !pending_reg;
                 tx_reg_next              = 1;
                 tx_crc_en_next           = 0;
                 tx_crc_clear_next        = 1;

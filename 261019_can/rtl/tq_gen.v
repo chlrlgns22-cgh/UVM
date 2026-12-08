@@ -13,7 +13,7 @@ module tq_gen (
     output reg tq_tick
 );
 
-    reg [4:0] brp_cnt, brp_cnt_next;
+    reg [7:0] brp_cnt, brp_cnt_next;
 
     always @(posedge clk, negedge resetn) begin
         if (!resetn || software_reset) begin
